@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="css/style.css" rel="stylesheet">
+<title>Top 5 Movies</title>
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="#one">Jump to #1</a></li>
+<li><a href="#one">Jump to #2</a></li>
+<li><a href="#one">Jump to #3</a></li>
+<li><a href="#one">Jump to #4</a></li>
+<li><a href="#one">Jump to #5</a></li>
+</ul>
+</nav>
+
+<main>
+<div>
+<h1>Top 5 movies of all time</h1>
+<ol>
+<li>
+<figure id="one">
+<img src="images/d00d4467632d9773cdfbc1c9449f6e4f524309688e153402612793a99b4f66ae.jpg" alt="Movie poster for kamen rider 555" width="75%">
+<figcaption> kamen rider 555
+</figcaption>
+</figure>
+</li>
+<li>
+<figure id="two">
+<img src="https://th.bing.com/th/id/OIP.ehlz7UdEypbVycZyp_MxHwHaKZ?w=208&h=293&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="kamen rider build" width="75%">
+<figcaption> kamen rider build </figcaption>
+</figure>
+</li>
+<li>
+<figure id="three">
+<img src="https://th.bing.com/th/id/OIP.gsSqjbc0SsBTmD1Z2IQilwHaJu?w=135&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="kamen rider W" width="75%">
+<figcaption>kamen rider W(2008)</figcaption>
+</figure>
+</li>
+<li>
+<figure id="four">
+<img src="https://th.bing.com/th/id/OIF.1YFg3f7MbCOVSMNoKa5vuQ?w=150&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="kamen rider ooo" width="75%">
+<figcaption>kamen rider ooo</figcaption>
+</figure>
+</li>
+<li>
+<figure id="five">
+<img src="https://th.bing.com/th/id/OIP.dTU7sTg-S39wAnzWHfIZagHaJ4?w=208&h=277&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="kamen rider agito" width="75%">
+<figcaption>12 kamen rider agito</figcaption>
+</figure>
+</li>
+</ol>
+</div>
+
+</main>
+</body>
+</html>
